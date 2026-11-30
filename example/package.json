@@ -16,12 +16,12 @@
     "lint-fix": "oxfmt && oxlint . --fix"
   },
   "dependencies": {
-    "@aws-lambda-powertools/logger": "2.36.0",
+    "@aws-lambda-powertools/logger": "2.37.0",
     "@modelcontextprotocol/server": "2.4.0",
     "aws-cdk-lib": "2.278.0",
     "aws-lambda-mcp-server": "workspace:*",
     "constructs": "10.8.1",
-    "hono": "4.13.20",
+    "hono": "4.13.21",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -30,8 +30,8 @@
     "@types/node": "26.6.6",
     "aws-cdk": "2.1149.0",
     "esbuild": "0.28.2",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "oxlint-plugin-awscdk": "^1.0.4",
     "tsx": "4.23.15",
     "typescript": "^7.0.2"
