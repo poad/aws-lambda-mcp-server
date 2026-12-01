@@ -197,6 +197,9 @@ importers:
       '@aws-lambda-powertools/logger':
         specifier: 2.37.0
         version: 2.37.0
+      '@hono/aws-lambda':
+        specifier: ^1.0.2
+        version: 1.0.2(hono@4.13.21)
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -528,6 +531,12 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@hono/aws-lambda@1.0.2':
+    resolution: {integrity: sha512-oKS9eTVlijlWOD5rdZPJQBX8h5XzOzRwPLU/nBQ0I3kbzGqcu0fHWW7NY+h6GG4NXWPCT8RO9a9e8zEXvFGIXg==}
+    engines: {node: '>=16.9.0'}
+    peerDependencies:
+      hono: '>=4.13.9 || ^5.0.0-0'
 
   '@hono/node-server@2.1.11':
     resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
@@ -1301,6 +1310,10 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@hono/aws-lambda@1.0.2(hono@4.13.21)':
+    dependencies:
+      hono: 4.13.21
 
   '@hono/node-server@2.1.11(hono@4.13.21)':
     dependencies:

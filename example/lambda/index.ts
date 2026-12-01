@@ -1,7 +1,7 @@
 import { Logger } from '@aws-lambda-powertools/logger';
+import { handle } from '@hono/aws-lambda';
 import { McpServer } from '@modelcontextprotocol/server';
 import { createHonoApp } from 'aws-lambda-mcp-server';
-import { handle } from 'hono/aws-lambda';
 import { z } from 'zod';
 
 const logger = new Logger();
