@@ -28,7 +28,7 @@
   "devDependencies": {
     "@hono/node-server": "2.1.11",
     "@types/aws-lambda": "8.10.164",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "aws-cdk": "2.1149.0",
     "esbuild": "0.28.2",
     "oxfmt": "^0.80.0",
