@@ -199,7 +199,7 @@ importers:
         version: 2.37.0
       '@hono/aws-lambda':
         specifier: ^1.0.2
-        version: 1.0.2(hono@4.13.22)
+        version: 1.0.2(hono@4.13.23)
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -213,15 +213,15 @@ importers:
         specifier: 10.8.1
         version: 10.8.1
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@hono/node-server':
         specifier: 2.1.11
-        version: 2.1.11(hono@4.13.22)
+        version: 2.1.11(hono@4.13.23)
       '@types/aws-lambda':
         specifier: 8.10.164
         version: 8.10.164
@@ -260,13 +260,13 @@ importers:
         version: 2.4.0
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.22)
+        version: 2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.23)
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -1007,8 +1007,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.13.22:
-    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   node@runtime:26.14.0:
@@ -1322,22 +1322,22 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/aws-lambda@1.0.2(hono@4.13.22)':
+  '@hono/aws-lambda@1.0.2(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
-  '@hono/node-server@2.1.11(hono@4.13.22)':
+  '@hono/node-server@2.1.11(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
   '@modelcontextprotocol/core@2.4.0':
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.22)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.23)':
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
-      hono: 4.13.22
+      hono: 4.13.23
 
   '@modelcontextprotocol/server@2.4.0':
     dependencies:
@@ -1593,7 +1593,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.13.22: {}
+  hono@4.13.23: {}
 
   node@runtime:26.14.0: {}
 
