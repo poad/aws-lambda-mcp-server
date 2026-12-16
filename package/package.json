@@ -59,9 +59,11 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "@aws-lambda-powertools/logger": "^2.34.0",
-    "@modelcontextprotocol/server": "^2.0.0",
-    "hono": "^4.13.3",
+    "@aws-lambda-powertools/logger": "^2.37.0",
+    "@modelcontextprotocol/core": "2.5.0",
+    "@modelcontextprotocol/hono": "2.0.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "hono": "^5.0.0",
     "zod": "^3.25 || ^4.0"
   }
 }
