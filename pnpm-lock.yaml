@@ -199,7 +199,7 @@ importers:
         version: 2.37.0
       '@hono/aws-lambda':
         specifier: ^1.0.2
-        version: 1.0.2(hono@5.0.0)
+        version: 1.0.2(hono@5.0.1)
       '@modelcontextprotocol/server':
         specifier: 2.5.0
         version: 2.5.0
@@ -213,24 +213,24 @@ importers:
         specifier: 10.8.1
         version: 10.8.1
       hono:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.0.1
+        version: 5.0.1
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@hono/node-server':
         specifier: 2.1.11
-        version: 2.1.11(hono@5.0.0)
+        version: 2.1.11(hono@5.0.1)
       '@types/aws-lambda':
-        specifier: 8.10.164
-        version: 8.10.164
+        specifier: 8.10.165
+        version: 8.10.165
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       aws-cdk:
-        specifier: 2.1149.0
-        version: 2.1149.0
+        specifier: 2.1150.0
+        version: 2.1150.0
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -260,20 +260,20 @@ importers:
         version: 2.5.0
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.0)
+        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.1)
       '@modelcontextprotocol/server':
         specifier: 2.5.0
         version: 2.5.0
       hono:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.0.1
+        version: 5.0.1
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       oxfmt:
         specifier: ^0.82.0
         version: 0.82.0
@@ -841,11 +841,11 @@ packages:
     resolution: {integrity: sha512-8gNwgIg89/v9asupdwKOOapwDbDBDsLO9h9YYGCbg7oUe6UECENHST/4r92L5kwOOR+y853P2SI190gWru4K4g==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@types/aws-lambda@8.10.164':
-    resolution: {integrity: sha512-XOnrazWcOd6yWPnR7DxqCBPPYciDjHq+NN8LPwwqBCJNXLyPJgKo47fZpJ113+oyAn9Zti0Cf6H4k6yPcE3WFg==}
+  '@types/aws-lambda@8.10.165':
+    resolution: {integrity: sha512-zV/gCSRMFsLEmU/IjbDSP62ASJYKQx2CGR1nuwUFJapA3kDYdB1xQ9JUkUDo+N0Mx9j69qTJK6i41ZpGvILvQQ==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -986,9 +986,9 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1149.0:
-    resolution: {integrity: sha512-Cj6iGj/lVCf8iSFNZeSjpTbh42yO1uINg9pSYcBJ3wfTwWRk0xQGu2YAi/iON+RWEWGJlJNT+TNewBx05Wd9Sw==}
-    engines: {node: '>= 18.0.0'}
+  aws-cdk@2.1150.0:
+    resolution: {integrity: sha512-As5zs8aeIaBmrX3vFroo1C+oKVAPL0fAmupF9A1uc3oBiRPArQbkdTEEnc6ojcpHx0f7J4U/xKO9nqgV1+l6fQ==}
+    engines: {node: '>= 22.0.0'}
     hasBin: true
 
   constructs@10.8.1:
@@ -1011,8 +1011,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@5.0.0:
-    resolution: {integrity: sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==}
+  hono@5.0.1:
+    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
     engines: {node: '>=22.12.0'}
 
   node@runtime:26.15.0:
@@ -1337,22 +1337,22 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/aws-lambda@1.0.2(hono@5.0.0)':
+  '@hono/aws-lambda@1.0.2(hono@5.0.1)':
     dependencies:
-      hono: 5.0.0
+      hono: 5.0.1
 
-  '@hono/node-server@2.1.11(hono@5.0.0)':
+  '@hono/node-server@2.1.11(hono@5.0.1)':
     dependencies:
-      hono: 5.0.0
+      hono: 5.0.1
 
   '@modelcontextprotocol/core@2.5.0':
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.0)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.1)':
     dependencies:
       '@modelcontextprotocol/server': 2.5.0
-      hono: 5.0.0
+      hono: 5.0.1
 
   '@modelcontextprotocol/server@2.5.0':
     dependencies:
@@ -1496,9 +1496,9 @@ snapshots:
 
   '@oxlint/plugins@1.97.0': {}
 
-  '@types/aws-lambda@8.10.164': {}
+  '@types/aws-lambda@8.10.165': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -1569,7 +1569,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1149.0: {}
+  aws-cdk@2.1150.0: {}
 
   constructs@10.8.1: {}
 
@@ -1611,7 +1611,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@5.0.0: {}
+  hono@5.0.1: {}
 
   node@runtime:26.15.0: {}
 
