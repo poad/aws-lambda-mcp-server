@@ -19,7 +19,7 @@
     "@aws-lambda-powertools/logger": "2.37.0",
     "@hono/aws-lambda": "^1.0.2",
     "@modelcontextprotocol/server": "2.5.0",
-    "aws-cdk-lib": "2.278.0",
+    "aws-cdk-lib": "2.279.0",
     "aws-lambda-mcp-server": "workspace:*",
     "constructs": "10.8.1",
     "hono": "5.0.1",
