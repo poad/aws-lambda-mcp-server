@@ -198,8 +198,8 @@ importers:
         specifier: 2.37.0
         version: 2.37.0
       '@hono/aws-lambda':
-        specifier: ^1.0.2
-        version: 1.0.2(hono@5.0.1)
+        specifier: ^1.0.3
+        version: 1.0.3(hono@5.0.2)
       '@modelcontextprotocol/server':
         specifier: 2.5.0
         version: 2.5.0
@@ -213,15 +213,15 @@ importers:
         specifier: 10.8.1
         version: 10.8.1
       hono:
-        specifier: 5.0.1
-        version: 5.0.1
+        specifier: 5.0.2
+        version: 5.0.2
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@hono/node-server':
         specifier: 2.1.11
-        version: 2.1.11(hono@5.0.1)
+        version: 2.1.11(hono@5.0.2)
       '@types/aws-lambda':
         specifier: 8.10.165
         version: 8.10.165
@@ -244,8 +244,8 @@ importers:
         specifier: ^1.0.6
         version: 1.0.6(@oxlint/plugins@1.97.0)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))
       tsx:
-        specifier: 4.23.15
-        version: 4.23.15
+        specifier: 4.23.16
+        version: 4.23.16
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -260,13 +260,13 @@ importers:
         version: 2.5.0
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.1)
+        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.2)
       '@modelcontextprotocol/server':
         specifier: 2.5.0
         version: 2.5.0
       hono:
-        specifier: 5.0.1
-        version: 5.0.1
+        specifier: 5.0.2
+        version: 5.0.2
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -281,8 +281,8 @@ importers:
         specifier: ^1.97.0
         version: 1.97.0(oxlint-tsgolint@7.0.2009)
       tsx:
-        specifier: 4.23.15
-        version: 4.23.15
+        specifier: 4.23.16
+        version: 4.23.16
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -532,8 +532,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@hono/aws-lambda@1.0.2':
-    resolution: {integrity: sha512-oKS9eTVlijlWOD5rdZPJQBX8h5XzOzRwPLU/nBQ0I3kbzGqcu0fHWW7NY+h6GG4NXWPCT8RO9a9e8zEXvFGIXg==}
+  '@hono/aws-lambda@1.0.3':
+    resolution: {integrity: sha512-EIj0KgAhUXtd2tIIWDyql9nEwFer+DzliaSW9lKA+zlkKnxR6NmzgGZgbctiDhH5yrzEWRBayFu7beR6BYM35A==}
     engines: {node: '>=16.9.0'}
     peerDependencies:
       hono: '>=4.13.9 || ^5.0.0-0'
@@ -1011,8 +1011,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@5.0.1:
-    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
     engines: {node: '>=22.12.0'}
 
   node@runtime:26.15.0:
@@ -1190,8 +1190,8 @@ packages:
     resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
     engines: {node: ^20.0.0 || >=22.0.0}
 
-  tsx@4.23.15:
-    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1337,22 +1337,22 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/aws-lambda@1.0.2(hono@5.0.1)':
+  '@hono/aws-lambda@1.0.3(hono@5.0.2)':
     dependencies:
-      hono: 5.0.1
+      hono: 5.0.2
 
-  '@hono/node-server@2.1.11(hono@5.0.1)':
+  '@hono/node-server@2.1.11(hono@5.0.2)':
     dependencies:
-      hono: 5.0.1
+      hono: 5.0.2
 
   '@modelcontextprotocol/core@2.5.0':
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.1)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@5.0.2)':
     dependencies:
       '@modelcontextprotocol/server': 2.5.0
-      hono: 5.0.1
+      hono: 5.0.2
 
   '@modelcontextprotocol/server@2.5.0':
     dependencies:
@@ -1611,7 +1611,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@5.0.1: {}
+  hono@5.0.2: {}
 
   node@runtime:26.15.0: {}
 
@@ -1682,7 +1682,7 @@ snapshots:
 
   tinypool@2.2.0: {}
 
-  tsx@4.23.15:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
