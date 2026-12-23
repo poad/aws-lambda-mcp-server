@@ -29,7 +29,7 @@
     "@hono/node-server": "2.1.13",
     "@types/aws-lambda": "8.10.165",
     "@types/node": "26.6.12",
-    "aws-cdk": "2.1150.0",
+    "aws-cdk": "2.1151.0",
     "esbuild": "0.28.2",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
